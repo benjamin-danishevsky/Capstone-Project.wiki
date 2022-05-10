@@ -4,7 +4,7 @@
  - R: As a current user, I want to be able to see my profile page so that I can see what I have posted in the past
  - U: As a current user, I want to be able to update my account info in case I want to change my bio
 
-## Tweets
+## Chirps
 
  - C: I want to be able to post a new chirp I just thought of so that I can share my thoughts with others
  - R: I want to see my and others' chirps 
